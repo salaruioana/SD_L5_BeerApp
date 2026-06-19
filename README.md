@@ -1,4 +1,5 @@
 How to Run
+- E DE LA LAB 6 !!!!!!!!
 - Deschide RabbitMQ pe localhost:5672 (interfața de administrare pe http://localhost:15672)
 
 - Creează exchange beerapp.direct (Type: direct)
